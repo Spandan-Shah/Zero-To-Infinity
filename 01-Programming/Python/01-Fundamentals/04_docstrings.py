@@ -312,3 +312,51 @@ def welcome():
 
 
 print(welcome.__doc__)
+
+"""
+9. MULTI-LINE STRINGS VS DOCSTRINGS
+------------------------------------------------------------
+
+A multi-line string is a string that extends across
+multiple lines using triple quotes.
+
+A docstring is a string that Python recognises as
+documentation because of its position.
+
+Not every multi-line string is a docstring.
+
+A standalone string appearing after another executable
+statement is not the module's docstring.
+
+Python recognises a string literal as the primary
+docstring when it is the first statement of a module,
+function, class or method.
+
+In this Python file, only the first documentation block
+containing the definition is the module docstring.
+
+The remaining standalone multi-line strings are used
+as educational notes.
+"""
+
+
+# 11. Ordinary Multi-line String
+
+message = """
+Welcome to Zero To Infinity.
+Learn without limits.
+Build beyond boundaries.
+"""
+
+print(message)
+
+
+# 12. String Appearing After an Executable Statement
+
+def demonstrate_string():
+    print("Python Programming")
+
+    """This string is not a function docstring."""
+
+
+print(demonstrate_string.__doc__)
