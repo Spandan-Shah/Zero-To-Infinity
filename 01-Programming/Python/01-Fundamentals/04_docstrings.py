@@ -18,3 +18,32 @@ of code does without reading its entire implementation.
 Python provides built-in mechanisms to access docstrings
 during program execution.
 """
+
+"""
+2. WHY DO WE NEED DOCSTRINGS?
+------------------------------------------------------------
+
+Imagine working on a software project containing thousands
+of lines of code developed by multiple engineers.
+
+Understanding every function by reading its implementation
+would require considerable time and effort.
+
+Docstrings help developers understand:
+
+    - What the code does.
+    - Why a particular component exists.
+    - What input values are required.
+    - What output values are returned.
+    - What exceptions may occur.
+    - How a particular component should be used.
+
+Advantages:
+
+    - Improves code readability.
+    - Simplifies code maintenance.
+    - Encourages code reusability.
+    - Improves collaboration between developers.
+    - Supports automatic documentation generation.
+    - Helps new developers understand existing projects.
+"""
