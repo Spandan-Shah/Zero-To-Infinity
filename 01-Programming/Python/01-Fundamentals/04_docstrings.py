@@ -47,3 +47,30 @@ Advantages:
     - Supports automatic documentation generation.
     - Helps new developers understand existing projects.
 """
+
+"""
+3. SYNTAX
+------------------------------------------------------------
+
+Docstrings are generally written using triple double quotes.
+
+Single-line Docstring:
+
+    '''Display a welcome message.'''
+
+
+Multi-line Docstring:
+
+    '''
+    Calculate the square of a number.
+
+    Accept a numeric value and return its square.
+    '''
+
+
+Both triple single quotes and triple double quotes are
+supported by Python.
+
+However, triple double quotes are recommended according
+to PEP 257 conventions.
+"""
