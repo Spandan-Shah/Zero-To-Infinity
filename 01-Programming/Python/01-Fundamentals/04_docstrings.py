@@ -215,3 +215,47 @@ print(type.__doc__)
 
 print("\nDocumentation of int():")
 print(int.__doc__)
+
+"""
+7. UNDERSTANDING THE help() FUNCTION
+------------------------------------------------------------
+
+help() is a built-in Python function used to display
+documentation about Python objects.
+
+It provides formatted information about an object's
+purpose, syntax, parameters and behaviour.
+
+Syntax:
+
+    help(object)
+
+Examples:
+
+    help(print)
+    help(len)
+    help(input)
+    help(str)
+
+The help() function can provide additional information
+such as function signatures, methods and inheritance.
+
+It is particularly useful when learning unfamiliar
+libraries, frameworks and built-in functions.
+
+When we write help(len), we pass the function itself
+to help() so that Python can display its documentation.
+
+Writing help(len()) would attempt to execute len()
+without an argument and produce a TypeError.
+"""
+
+
+# 07. Using the help() Function
+
+help(len)
+
+
+# 08. Accessing print() Documentation Using help()
+
+help(print)
