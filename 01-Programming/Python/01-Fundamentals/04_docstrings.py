@@ -74,3 +74,47 @@ supported by Python.
 However, triple double quotes are recommended according
 to PEP 257 conventions.
 """
+
+"""
+4. TYPES OF DOCSTRINGS
+------------------------------------------------------------
+
+A. Module Docstring
+
+    A module is a Python file containing Python code.
+
+    A module docstring describes the overall purpose,
+    functionality and responsibilities of the file.
+
+    It must appear as the first statement of the module.
+
+
+B. Function Docstring
+
+    A function is a reusable block of code designed
+    to perform a specific task.
+
+    A function docstring describes:
+
+        - Purpose of the function.
+        - Input parameters.
+        - Return values.
+        - Possible exceptions.
+        - Usage instructions.
+
+
+C. Class Docstring
+
+    A class is a blueprint used to create objects.
+
+    A class docstring describes the purpose, attributes,
+    methods and behaviour of a class.
+
+
+D. Method Docstring
+
+    A method is a function associated with a class.
+
+    A method docstring describes the operation performed
+    by that particular method.
+"""
