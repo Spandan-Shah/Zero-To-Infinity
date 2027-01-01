@@ -118,3 +118,26 @@ D. Method Docstring
     A method docstring describes the operation performed
     by that particular method.
 """
+
+"""
+5. RULES OF DOCSTRINGS
+------------------------------------------------------------
+
+    1. A docstring must be the first statement of
+       the component it documents.
+
+    2. Comments and blank lines may appear before
+       a docstring.
+
+    3. Triple double quotes are recommended.
+
+    4. Docstrings can be single-line or multi-line.
+
+    5. Not every triple-quoted string is a docstring.
+
+    6. Docstrings are normally accessible during
+       program execution.
+
+    7. Python provides the __doc__ attribute and
+       help() function to access documentation.
+"""
