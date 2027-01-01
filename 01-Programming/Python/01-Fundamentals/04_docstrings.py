@@ -259,3 +259,56 @@ help(len)
 # 08. Accessing print() Documentation Using help()
 
 help(print)
+
+"""
+8. DIFFERENCE BETWEEN COMMENTS AND DOCSTRINGS
+------------------------------------------------------------
+
+COMMENTS
+
+    - Written using the hash symbol.
+    - Explain implementation details.
+    - Ordinary comments are ignored during execution.
+    - Cannot be accessed using __doc__.
+    - Mainly intended for developers reading source code.
+
+
+DOCSTRINGS
+
+    - Conventionally written using triple double quotes.
+    - Document functionality and usage.
+    - Normally accessible during program execution.
+    - Can be accessed using __doc__.
+    - Can be displayed using help().
+    - Support automatic documentation generation.
+
+
+A comment generally explains why something is implemented
+in a particular way.
+
+A docstring generally explains what a component does
+and how it should be used.
+"""
+
+
+# 09. User-Defined Function with Docstring
+
+def display_message():
+    """Display a motivational message for continuous learning."""
+
+    print("Learn without limits.")
+    print("Build beyond boundaries.")
+
+
+print(display_message.__doc__)
+
+display_message()
+
+
+# 10. User-Defined Function without Docstring
+
+def welcome():
+    print("Welcome to Zero To Infinity")
+
+
+print(welcome.__doc__)
