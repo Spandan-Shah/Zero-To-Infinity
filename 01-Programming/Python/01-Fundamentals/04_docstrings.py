@@ -141,3 +141,77 @@ D. Method Docstring
     7. Python provides the __doc__ attribute and
        help() function to access documentation.
 """
+
+"""
+6. UNDERSTANDING THE __doc__ ATTRIBUTE
+------------------------------------------------------------
+
+__doc__ is a special Python attribute that provides
+access to the documentation string of an object.
+
+The double underscores before and after the word doc
+indicate a special Python name.
+
+These names are commonly known as Dunder Names.
+
+Dunder stands for Double Underscore.
+
+Examples:
+
+    __doc__
+    __name__
+    __init__
+    __str__
+
+Syntax:
+
+    object.__doc__
+
+Examples:
+
+    print.__doc__
+    len.__doc__
+    input.__doc__
+    type.__doc__
+
+Using __doc__ directly inside a Python file provides
+access to the module's documentation string.
+
+If a user-defined function does not contain a docstring,
+its __doc__ attribute normally contains None.
+"""
+
+
+# 01. Accessing Module Docstring
+
+print(__doc__)
+
+
+# 02. Accessing Documentation of print()
+
+print("\nDocumentation of print():")
+print(print.__doc__)
+
+
+# 03. Accessing Documentation of len()
+
+print("\nDocumentation of len():")
+print(len.__doc__)
+
+
+# 04. Accessing Documentation of input()
+
+print("\nDocumentation of input():")
+print(input.__doc__)
+
+
+# 05. Accessing Documentation of type()
+
+print("\nDocumentation of type():")
+print(type.__doc__)
+
+
+# 06. Accessing Documentation of int()
+
+print("\nDocumentation of int():")
+print(int.__doc__)
